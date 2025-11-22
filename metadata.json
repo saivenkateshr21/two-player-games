@@ -1,0 +1,5 @@
+{
+  "name": "Duel Arena AI",
+  "description": "A polished suite of classic local two-player games (Tic-Tac-Toe, Connect Four, Rock Paper Scissors) enhanced with real-time, witty commentary from Gemini AI.",
+  "requestFramePermissions": []
+}
